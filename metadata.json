@@ -1,0 +1,7 @@
+{
+  "name": "AI Career Mentor",
+  "description": "An AI-powered platform to help you manage your career path, find matching job opportunities, and create personalized learning roadmaps.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
